@@ -104,6 +104,7 @@ Weekly logs are maintained in the [`weekly_report/`](./weekly_report/) directory
 | **x402 Agent Payments** | Week 24 | `x402-facilitator` & `@x402-fiber` SDK (`exact` scheme, `upto` capability math, FNN v0.9.1 spike) | [`24th_week`](./weekly_report/24th_week/Week24_report.md) |
 | **CKB Whitehat Security** | Week 25 | `ckb-whitehat` CLI/skill & deterministic security audits of `Dular` (F1–F9, on-chain C4.1–C4.5) and `tapfiber` (S1–S7) | [`25th_week`](./weekly_report/25th_week/Week25_report.md) |
 | **Whitehat Eval & On-Chain CLI** | Week 26 | `ckb-whitehat` unattended CLI (`PR #1`), `SKILL.md` proof bar, `compare-runs.mjs` scorer & `dular/agent-run` benchmark | [`26th_week`](./weekly_report/26th_week/Week26_report.md) |
+| **Whitehat Go CLI & v0.1.1** | Week 27 | `ckb-whitehat` static Go CLI port (`PR #3`, `v0.1.0`/`v0.1.1`), audit remediation (`PR #2`) & `tapfiber` F1–F14 expansion | [`27th_week`](./weekly_report/27th_week/Week27_report.md) |
 
 ---
 
