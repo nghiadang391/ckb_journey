@@ -106,6 +106,7 @@ Weekly logs are maintained in the [`weekly_report/`](./weekly_report/) directory
 | **Whitehat Eval & On-Chain CLI** | Week 26 | `ckb-whitehat` unattended CLI (`PR #1`), `SKILL.md` proof bar, `compare-runs.mjs` scorer & `dular/agent-run` benchmark | [`26th_week`](./weekly_report/26th_week/Week26_report.md) |
 | **Whitehat Go CLI & v0.1.1** | Week 27 | `ckb-whitehat` static Go CLI port (`PR #3`, `v0.1.0`/`v0.1.1`), audit remediation (`PR #2`) & `tapfiber` F1–F14 expansion | [`27th_week`](./weekly_report/27th_week/Week27_report.md) |
 | **Whitehat Devnet & v0.4.3** | Week 28 | `ckb-whitehat` `v0.1.2`–`v0.4.3`: live TUI, read-only `init`, Docker CKB/Fiber devnet, `agy` support & `C1`–`C3`/`H1`–`H6` hardening | [`28th_week`](./weekly_report/28th_week/Week28_report.md) |
+| **ZeroBreak Fiber Venue Tab** | Week 29 | `ZeroBreak` 3-node Fiber hackathon MVP (`fiber-rpc`, `hub-api`, `web`), Gate 1 hold-cancel proof & live Pudge Testnet channels | [`29th_week`](./weekly_report/29th_week/Week29_report.md) |
 
 ---
 
